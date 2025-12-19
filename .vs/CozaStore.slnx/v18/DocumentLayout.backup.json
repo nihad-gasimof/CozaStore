@@ -1,0 +1,246 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|c:\\users\\ii novbe\\onedrive\\desktop\\cozastore\\cozastore\\repository\\concurate\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|solutionrelative:cozastore\\repository\\concurate\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|c:\\users\\ii novbe\\onedrive\\desktop\\cozastore\\cozastore\\repository\\abstract\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|solutionrelative:cozastore\\repository\\abstract\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|c:\\users\\ii novbe\\onedrive\\desktop\\cozastore\\cozastore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|solutionrelative:cozastore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|c:\\users\\ii novbe\\onedrive\\desktop\\cozastore\\cozastore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|solutionrelative:cozastore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|c:\\users\\ii novbe\\onedrive\\desktop\\cozastore\\cozastore\\dal\\cozastoredb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|solutionrelative:cozastore\\dal\\cozastoredb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|c:\\users\\ii novbe\\onedrive\\desktop\\cozastore\\cozastore\\models\\enums\\color.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|solutionrelative:cozastore\\models\\enums\\color.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|c:\\users\\ii novbe\\onedrive\\desktop\\cozastore\\cozastore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|solutionrelative:cozastore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|c:\\users\\ii novbe\\onedrive\\desktop\\cozastore\\cozastore\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|solutionrelative:cozastore\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|c:\\users\\ii novbe\\onedrive\\desktop\\cozastore\\cozastore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|solutionrelative:cozastore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|c:\\users\\ii novbe\\onedrive\\desktop\\cozastore\\cozastore\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|solutionrelative:cozastore\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|c:\\users\\ii novbe\\onedrive\\desktop\\cozastore\\cozastore\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|solutionrelative:cozastore\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|c:\\users\\ii novbe\\onedrive\\desktop\\cozastore\\cozastore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71801656-D646-83F4-4DD7-B013B5A24DDB}|CozaStore\\CozaStore.csproj|solutionrelative:cozastore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Repository\\Concurate\\Repository.cs",
+              "RelativeDocumentMoniker": "CozaStore\\Repository\\Concurate\\Repository.cs",
+              "ToolTip": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Repository\\Concurate\\Repository.cs",
+              "RelativeToolTip": "CozaStore\\Repository\\Concurate\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:52:58.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Repository\\Abstract\\IRepository.cs",
+              "RelativeDocumentMoniker": "CozaStore\\Repository\\Abstract\\IRepository.cs",
+              "ToolTip": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Repository\\Abstract\\IRepository.cs*",
+              "RelativeToolTip": "CozaStore\\Repository\\Abstract\\IRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:52:43.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Color.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Models\\Enums\\Color.cs",
+              "RelativeDocumentMoniker": "CozaStore\\Models\\Enums\\Color.cs",
+              "ToolTip": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Models\\Enums\\Color.cs",
+              "RelativeToolTip": "CozaStore\\Models\\Enums\\Color.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:38:04.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\appsettings.json",
+              "RelativeDocumentMoniker": "CozaStore\\appsettings.json",
+              "ToolTip": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\appsettings.json",
+              "RelativeToolTip": "CozaStore\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-19T14:27:25.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CozaStoreDb.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\DAL\\CozaStoreDb.cs",
+              "RelativeDocumentMoniker": "CozaStore\\DAL\\CozaStoreDb.cs",
+              "ToolTip": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\DAL\\CozaStoreDb.cs",
+              "RelativeToolTip": "CozaStore\\DAL\\CozaStoreDb.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvwsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:26:44.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Models\\ProductImage.cs",
+              "RelativeDocumentMoniker": "CozaStore\\Models\\ProductImage.cs",
+              "ToolTip": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Models\\ProductImage.cs",
+              "RelativeToolTip": "CozaStore\\Models\\ProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:22:54.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "CozaStore\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "CozaStore\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:18:30.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "CozaStore\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Models\\Category.cs",
+              "RelativeToolTip": "CozaStore\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:15:58.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "CozaStore\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Models\\Product.cs",
+              "RelativeToolTip": "CozaStore\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:11:18.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CozaStore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CozaStore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T14:07:26.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CozaStore\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CozaStore\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:03:49.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Program.cs",
+              "RelativeDocumentMoniker": "CozaStore\\Program.cs",
+              "ToolTip": "C:\\Users\\II novbe\\OneDrive\\Desktop\\CozaStore\\CozaStore\\Program.cs",
+              "RelativeToolTip": "CozaStore\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:03:20.729Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1438,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
